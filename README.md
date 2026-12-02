@@ -23,8 +23,7 @@
 - HTML5
 - CSS3
 
-### 📊 GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=muzodev&show_icons=true&theme=tokyonight)
+
 
 ---
 
