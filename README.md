@@ -1,7 +1,7 @@
 
-<h1 align="center">Hi, I'm Muzaffer Ege 👋</h1>
+<h1 align="center">Merhaba, ben Muzaffer Ege! 👋</h1>
 
-<h3 align="center">🇹🇷 Passionate Software Developer from Türkiye</h3>
+<h3 align="center">🇹🇷 Türkiye'den tutkulu bir yazılım geliştiricisi</h3>
 
 <p align="center">
   💻 C# | C++ | Python | JavaScript | HTML | CSS
@@ -9,24 +9,29 @@
 
 ---
 
-### 🚀 About Me
-- 🔭 I'm interested in software development.
-- 🌱 I'm constantly learning new technologies.
-- 💻 I enjoy building projects and solving problems.
-- 🎯 My goal is to become a skilled software developer.
+## 🚀 Hakkımda
 
-### 🛠️ Technologies & Languages
-- C#
-- C++
+- 💻 Yazılım geliştirmeye tutkuyla ilgi duyuyorum.
+- 🌱 Sürekli yeni teknolojiler öğreniyorum.
+- 🔧 Farklı alanlarda projeler geliştiriyorum.
+- 🎯 Kendimi her gün daha ileriye taşımayı hedefliyorum.
+- 🚀 Öğrenmeye, üretmeye ve keşfetmeye devam ediyorum.
+
+## 🛠️ İlgi Alanlarım
+
+- C# ve .NET
+- C++ Programlama
 - Python
+- Web Geliştirme
+- HTML ve CSS
 - JavaScript
-- HTML5
-- CSS3
 
 
 
 ---
 
+<h3 align="center">💡 Sürekli öğren, sürekli geliştir!</h3>
+
 <p align="center">
-  <b>Always learning. Always building. 🚀</b>
+  ⭐ Projelerime göz atmayı unutma!
 </p>
